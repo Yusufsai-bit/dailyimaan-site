@@ -28,7 +28,7 @@
     <header>
       <div class="app-name">Daily Imaan</div>
       <h1>Privacy Policy</h1>
-      <div class="effective">Effective November 28, 2026</div>
+      <div class="effective">Effective December 12, 2026</div>
     </header>
     <div class="intro">
       Daily Imaan is built to respect your privacy. We do not require an account and do not use third-party advertising or analytics services. This page explains what data the app uses and where it goes, including the requests it sends to third-party services (section 5).
@@ -41,15 +41,15 @@
       <li>Your reading progress and streak counter.</li>
       <li>Your daily intentions / good-deed checkmarks.</li>
       <li>Your settings (dark mode, reciter, prayer calculation method, juristic school, daily reminder times).</li>
-      <li>Cached tafsir text (Ibn Kathir, Abridged). Entries older than 7 days are deleted when the app starts or returns to the foreground. The app cannot delete anything while it is closed, so an expired entry can stay on the device until the next time you open the app.</li>
-      <li>Cached prayer times for your area, including the rounded coordinates used for the calculation.</li>
+      <li>A synced copy of the English Quran translation when the source (QuranEnc) publishes a newer version. The bundled copy stays available offline either way.</li>
+      <li>Cached prayer times for your area, including the coordinates used for the calculation.</li>
     </ul>
 
     <h2>2. Cloud backup</h2>
     <p>The app contains code for an optional anonymous cloud backup. It is not set up in this version, so the data above is not uploaded to any server we run. If a future version turns it on, this policy will be updated first.</p>
 
     <h2>3. Location</h2>
-    <p>If you grant location permission, the app uses your current coordinates only to calculate accurate prayer times and to point the Qibla compass towards Makkah. Coordinates are sent to AlAdhan (api.aladhan.com) when fetching prayer times. On the device, the app keeps only a rounded copy of your coordinates in its local cache. We do not sell coordinates or share them with advertisers.</p>
+    <p>If you grant location permission, the app uses your current coordinates only to calculate accurate prayer times and to point the Qibla compass towards Makkah. Coordinates are sent to AlAdhan (api.aladhan.com) when fetching prayer times. On the device, the app keeps your coordinates in its on-device cache so prayer times still load offline; a rounded copy is used to decide when your area has changed enough to refresh. We do not sell coordinates or share them with advertisers.</p>
     <p>You can revoke location access at any time from your device's system settings; the app will fall back to a default location or ask you to re-enable permission.</p>
 
     <h2>4. Notifications</h2>
@@ -59,8 +59,8 @@
     <p>The app makes outbound network requests to the following services to deliver Quranic content. We do not control these third parties; please refer to their respective privacy policies for details.</p>
     <ul>
       <li>AlAdhan (api.aladhan.com), receives your coordinates and chosen calculation method to return prayer times and Hijri dates.</li>
-      <li>Quran.com Foundation (api.qurancdn.com), receives a verse reference to return the Ibn Kathir tafsir.</li>
-      <li>Islamic Network audio CDN (cdn.islamic.network) and EveryAyah (everyayah.com), receive a surah/ayah/reciter reference to return the audio recitation MP3.</li>
+      <li>QuranEnc (quranenc.com), receives no personal data; the app checks the current translation version and downloads the updated English text only when the source issues a newer version.</li>
+      <li>Islamic Network audio CDN (cdn.islamic.network), receives a surah/ayah/reciter reference to return the audio recitation MP3.</li>
     </ul>
     <p>We do not send these services an account identifier. Like any web request, each one can see your IP address and the details of the request itself, including your coordinates in the case of AlAdhan.</p>
 
@@ -74,7 +74,10 @@
     <p>The data in section 1 lives on your device. Uninstalling the app or clearing its data from system settings erases it.</p>
 
     <h2>9. Changes to this policy</h2>
-    <p>If we change this policy, we will update the "Effective" date at the top of this page.</p>
+    <p>If we change this policy, we will update the "Effective" date at the top and, where the change is material, surface a notice in the app on next launch.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions or concerns: please reach out to the support email listed on our App Store / Play Store listing.</p>
 
     <footer>Daily Imaan &mdash; a calm companion for daily worship. Questions or requests: <a href="mailto:support@dailyimaan.com">support@dailyimaan.com</a></footer>
   </div>
