@@ -28,19 +28,55 @@
     <header>
       <div class="app-name">Daily Imaan</div>
       <h1>Privacy Policy</h1>
-      <div class="effective">Last updated: November 25, 2026</div>
+      <div class="effective">Effective November 28, 2026</div>
     </header>
     <div class="intro">
-      Daily Imaan is a prayer companion. It works almost entirely on your iPhone. This page explains, in plain language, the few things the app sends off your device and what stays on it.
+      Daily Imaan is built to respect your privacy. We do not require an account and do not use third-party advertising or analytics services. This page explains what data the app uses and where it goes, including the requests it sends to third-party services (section 5).
     </div>
-    <p><strong>What stays on your phone.</strong> Your bookmarks, reading progress, streak, adhkar counts, and settings are stored on your device. They are not uploaded.</p>
-    <p><strong>What leaves your phone, and why.</strong> Prayer times: the app sends your location (latitude and longitude) to the AlAdhan prayer-times service (aladhan.com), which replies with today's times for where you are. The app has no account, so it sends no name, email, or user ID. Its terms say it keeps request logs for up to 29 days. Recitation audio: when you press Listen, audio streams from the alquran.cloud audio service (or, for Saad Al-Ghamdi's recitation, from the EveryAyah service at everyayah.com), and the same applies to that request. Tafsir: when you open an ayah's tafsir, the text is fetched from Quran.com's public API and kept on your phone so you can read it again without a connection. The app attaches no name, email, or account identifier to these requests; as with any internet service, the providers receive the technical network address and ordinary request data needed to answer. Everything else (the Quran text, hadith, adhkar, the 99 names, and duas) is bundled inside the app and works fully offline.</p>
-    <p><strong>What the app does not do.</strong> No accounts or sign-ups. No advertising. Your information is never sold or shared with advertisers. The app sends no analytics, usage statistics, or crash reports anywhere.</p>
-    <p><strong>Permissions the app asks for.</strong> Location, to calculate prayer times for where you are and to point the qibla compass. If you decline, location-based features will be limited and everything else keeps working. Notifications, optional, for the daily ayah and prayer reminders you choose to turn on. Both can be changed in iOS Settings at any time.</p>
-    <p><strong>Children.</strong> The app asks no one, of any age, for a name, email, or other personal details. Its use of location is described above.</p>
-    <p><strong>Changes.</strong> If what the app sends or stores ever changes, this page will be updated before the change ships.</p>
-    <p><strong>Contact.</strong> <a href="mailto:support@dailyimaan.com">support@dailyimaan.com</a></p>
-    <footer>Daily Imaan &mdash; a calm companion for daily worship.</footer>
+
+    <h2>1. Information stored on your device</h2>
+    <p>The app stores the following data locally on your device. Cloud backup is covered in section 2.</p>
+    <ul>
+      <li>Your bookmarks (which ayat you've saved).</li>
+      <li>Your reading progress and streak counter.</li>
+      <li>Your daily intentions / good-deed checkmarks.</li>
+      <li>Your settings (dark mode, reciter, prayer calculation method, juristic school, daily reminder times).</li>
+      <li>Cached tafsir text (Ibn Kathir, Abridged). Entries older than 7 days are deleted when the app starts or returns to the foreground. The app cannot delete anything while it is closed, so an expired entry can stay on the device until the next time you open the app.</li>
+      <li>Cached prayer times for your area, including the rounded coordinates used for the calculation.</li>
+    </ul>
+
+    <h2>2. Cloud backup</h2>
+    <p>The app contains code for an optional anonymous cloud backup. It is not set up in this version, so the data above is not uploaded to any server we run. If a future version turns it on, this policy will be updated first.</p>
+
+    <h2>3. Location</h2>
+    <p>If you grant location permission, the app uses your current coordinates only to calculate accurate prayer times and to point the Qibla compass towards Makkah. Coordinates are sent to AlAdhan (api.aladhan.com) when fetching prayer times. On the device, the app keeps only a rounded copy of your coordinates in its local cache. We do not sell coordinates or share them with advertisers.</p>
+    <p>You can revoke location access at any time from your device's system settings; the app will fall back to a default location or ask you to re-enable permission.</p>
+
+    <h2>4. Notifications</h2>
+    <p>Daily reminders and prayer-time alerts are scheduled locally on your device using Expo Notifications. The text of each reminder (the ayah of the day) is generated on-device from a fixed library bundled with the app. We cannot see whether or when a notification fires.</p>
+
+    <h2>5. Third-party services</h2>
+    <p>The app makes outbound network requests to the following services to deliver Quranic content. We do not control these third parties; please refer to their respective privacy policies for details.</p>
+    <ul>
+      <li>AlAdhan (api.aladhan.com), receives your coordinates and chosen calculation method to return prayer times and Hijri dates.</li>
+      <li>Quran.com Foundation (api.qurancdn.com), receives a verse reference to return the Ibn Kathir tafsir.</li>
+      <li>Islamic Network audio CDN (cdn.islamic.network) and EveryAyah (everyayah.com), receive a surah/ayah/reciter reference to return the audio recitation MP3.</li>
+    </ul>
+    <p>We do not send these services an account identifier. Like any web request, each one can see your IP address and the details of the request itself, including your coordinates in the case of AlAdhan.</p>
+
+    <h2>6. Crash reporting</h2>
+    <p>The app contains code for optional crash reporting. It is not set up in this version, so no crash reports are sent.</p>
+
+    <h2>7. Children's privacy</h2>
+    <p>Daily Imaan is suitable for all ages and does not knowingly collect information from children. There is no chat, no user-generated content, and no advertising.</p>
+
+    <h2>8. Deleting your data</h2>
+    <p>The data in section 1 lives on your device. Uninstalling the app or clearing its data from system settings erases it.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If we change this policy, we will update the "Effective" date at the top of this page.</p>
+
+    <footer>Daily Imaan &mdash; a calm companion for daily worship. Questions or requests: <a href="mailto:support@dailyimaan.com">support@dailyimaan.com</a></footer>
   </div>
 </body>
 </html>
